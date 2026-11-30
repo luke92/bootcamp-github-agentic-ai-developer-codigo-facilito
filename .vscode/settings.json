@@ -1,0 +1,17 @@
+{
+  "markdownlint.config": {
+    "MD060": false
+  },
+  "cSpell.language": "en,es",
+  "cSpell.words": [
+    "agéntica",
+    "agénticos",
+    "bankfacilito",
+    "bootcamp",
+    "Brakeman",
+    "CODEOWNERS",
+    "Facilito",
+    "multiagente",
+    "rulesets"
+  ]
+}
